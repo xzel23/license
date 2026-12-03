@@ -8,7 +8,7 @@ sonar-plugin = "7.6.0.18749"
 spotbugs-plugin = "6.5.15"
 test-logger-plugin = "4.0.0"
 
-dua3-utility = "25.2.7"
+dua3-utility = "25.3.0-SNAPSHOT"
 
 jspecify = "1.0.1"
 junit-bom = "6.1.3"
