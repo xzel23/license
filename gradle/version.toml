@@ -1,5 +1,5 @@
 [versions]
-projectVersion = "0.9.0"
+projectVersion = "0.9.1-SNAPSHOT"
 jdkVersion = "25"
 cabe-plugin = "4.5.0"
 jdkprovider-plugin = "0.11.0"
@@ -8,7 +8,7 @@ sonar-plugin = "7.6.0.18749"
 spotbugs-plugin = "6.5.15"
 test-logger-plugin = "4.0.0"
 
-dua3-utility = "26.2.0"
+dua3-utility = "26.2.1-SNAPSHOT"
 
 
 jspecify = "1.0.1"
